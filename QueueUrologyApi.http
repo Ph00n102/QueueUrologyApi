@@ -1,0 +1,6 @@
+@QueueUrologyApi_HostAddress = http://localhost:5167
+
+GET {{QueueUrologyApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
